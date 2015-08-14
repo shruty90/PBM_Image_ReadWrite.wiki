@@ -22,3 +22,6 @@ This module can be easily extended to PPM and PGM images.
 The difference would lie in the values we look for while we parse the header and the the way we deal with the packed bits.  
 The value of bpp(bits per plane ) would change from 1 (for binary) to 8 (PGM) and 24(PPM).
 
+####Source for images :[Image Source](http://people.sc.fsu.edu/~jburkardt/data/pbma/pbma.html)
+####More on PBM image formats :[PBM format  Information](http://netpbm.sourceforge.net/doc/pbm.html)
+
