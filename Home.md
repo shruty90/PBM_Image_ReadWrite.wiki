@@ -1,6 +1,6 @@
 Welcome to the PBM_Image_ReadWrite wiki!
 
-#Read and Write a PBM binary file in C using Visual Studio 2013.
+#Read and Write a PBM binary image in C using Visual Studio 2013.
 
 ## What does the module do?
 The Image read and write module works for binary Portable Bit map (P4) images. It makes no use of external image processing libraries. As students, a lot of time we are expected to write a code without the use of external packages /libraries.This is also mostly true if we are writing code that ends up on an embedded system. This code was aimed at PBM images because my bigger objective is to perform Morphological Thinning on an image (a code equivalent to [BWMorph](http://www.mathworks.com/help/images/ref/bwmorph.html) ). 
